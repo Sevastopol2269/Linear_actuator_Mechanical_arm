@@ -15,7 +15,7 @@ Reported hardware configuration:
 - Arduino Uno R3, MPU-6050, and L298N dual motor driver.
 - 300 RPM 12 V geared motor with a linear actuator; 150 RPM BO motor with a wheel for the base.
 - MG996R elbow servo, MG90S gripper servo, and 470 kΩ potentiometer.
-- PVC frame and jumper wires. The document specifies an L7806 regulator for 6 V servo power and a 12 V, 2.33 A adapter; verify the current and thermal requirements of your actual components before using these ratings.
+- PVC frame and jumper wires. The reported power setup uses an L7806 regulator for 6 V servo power and a 12 V, 2.33 A adapter; verify the current and thermal requirements of your actual components before using these ratings.
 
 ## Pin map
 
