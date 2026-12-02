@@ -10,7 +10,7 @@ A wired hand controller uses an MPU-6050 and a potentiometer to control two serv
 
 ## Hardware
 
-The project document lists this configuration:
+Reported hardware configuration:
 
 - Arduino Uno R3, MPU-6050, and L298N dual motor driver.
 - 300 RPM 12 V geared motor with a linear actuator; 150 RPM BO motor with a wheel for the base.
