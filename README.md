@@ -4,6 +4,8 @@ A wired hand controller uses an MPU-6050 and a potentiometer to control two serv
 
 **Patent status:** Patented. A reference link will be added when available.
 
+![Circuit diagram](docs/images/circuit-diagram.svg)
+
 ![Project control flowchart](docs/images/control-flowchart.png)
 
 *The flowchart is a conceptual overview, not a wiring diagram. Its smoothing step is not implemented in the current sketch, which uses threshold checks and waits 200 ms per loop.*
@@ -46,6 +48,12 @@ Use a motor driver rated for your motors. Power motors and servos from suitable 
 
 At exactly -45°, ±30°, or an analog reading of 550, the affected output keeps its previous value. These fixed thresholds are not safety limits; adjust the mechanism and control values for your build.
 
+## Prototype
+
+![Close-up of the robotic arm prototype](docs/images/prototype-closeup.png)
+
+![Robotic arm prototype overview](docs/images/prototype-overview.png)
+
 ## Arduino IDE
 
 The screenshots show the sketch in the Arduino IDE. The complete source is in [`firmware/robotic_arm/robotic_arm.ino`](firmware/robotic_arm/robotic_arm.ino).
@@ -58,5 +66,5 @@ The screenshots show the sketch in the Arduino IDE. The complete source is in [`
 
 ```text
 firmware/robotic_arm/   Arduino sketch
-docs/images/            Flowchart and IDE screenshots
+docs/images/            Circuit diagram, flowchart, prototype, and IDE images
 ```
