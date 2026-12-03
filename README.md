@@ -4,7 +4,7 @@ A wired hand controller uses an MPU-6050 and a potentiometer to control two serv
 
 **Patent status:** Patented. A reference link will be added when available.
 
-![Circuit diagram](docs/images/circuit-diagram.svg)
+![Original wiring diagram](docs/images/wiring-diagram.png)
 
 ![Project control flowchart](docs/images/control-flowchart.png)
 
@@ -66,5 +66,5 @@ The screenshots show the sketch in the Arduino IDE. The complete source is in [`
 
 ```text
 firmware/robotic_arm/   Arduino sketch
-docs/images/            Circuit diagram, flowchart, prototype, and IDE images
+docs/images/            Wiring diagram, flowchart, prototype, and IDE images
 ```
